@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# みどり社労士事務所 デモサイト
 
-## Getting Started
+社会保険労務士事務所のデモサイトです。
 
-First, run the development server:
+## 技術スタック
+
+- **Next.js 16** (App Router)
+- **Tailwind CSS v4**
+- **TypeScript**
+- **デプロイ**: Vercel
+
+## ページ構成（7ページ）
+
+| ページ | パス | 内容 |
+|--------|------|------|
+| トップ | `/` | ヒーロー、サービス概要、強み、アクセス・CTA |
+| サービス紹介 | `/services` | 社会保険手続・労務管理・給与計算・就業規則・助成金 |
+| 料金表 | `/pricing` | 顧問料・スポット料金の一覧テーブル |
+| 事務所概要 | `/about` | 代表挨拶、事務所理念、事務所情報、沿革 |
+| お知らせ | `/news` | お知らせ・コラム記事の一覧 |
+| よくある質問 | `/faq` | アコーディオン形式のQ&A |
+| お問い合わせ | `/contact` | お問い合わせフォーム（フロントのみ） |
+
+## セットアップ
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[http://localhost:3000](http://localhost:3000) で確認できます。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## デザイン
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **カラー**: プライマリ=#1B4D3E（深緑）、アクセント=#C8A45C（金）
+- **フォント**: Noto Sans JP
+- **レスポンシブ**: モバイルファースト
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+> ※ これはデモサイトです。実在の事務所とは関係ありません。
